@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merry Christmas! 🎄</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="christmas-icon.jpg" type="image/jpg">
+</head>
+
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <section class="hero" id="hero">
+        <div class="snowman-container fade-in">
+    <div class="snowman">
+        <div class="snow-hat"></div>
+        
+        <div class="snow-body top">
+            <div class="snow-eye left"></div>
+            <div class="snow-eye right"></div>
+            <div class="snow-nose"></div>
+        </div>
+
+        <div class="snow-body middle"></div>
+
+        <div class="snow-body bottom"></div>
+    </div>
+</div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="typewriter" id="typewriter">
+                Merry Christmas! 🎄
+            </h1>
+
+            <p class="subtitle fade-in">
+                Wishing you a season filled with warmth, comfort, and good cheer!
+            </p>
+
+            <div class="floating-elements">
+                <div class="float-el">❄️</div>
+                <div class="float-el">🎁</div>
+                <div class="float-el">✨</div>
+                <div class="float-el">🦌</div>
+                <div class="float-el">⛄</div>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('santa-arrival')">
+                See Santa's Arrival 🎅
+            </button>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section class="santa-section" id="santa-arrival">
+        <div class="night-sky-bg"></div>
+
+        <div class="santa-fly-container">
+             <img src="—Pngtree—santa claus flying sleigh with_23409546.png" alt="Santa Flying" class="santa-sleigh-img">
+        </div>
+    </section>
+
+
+    <section class="message-section" id="message">
+    <div class="container">
+        <div class="message-card" data-aos="fade-up">
+            <h2 class="message-title">For My Babiee 💑</h2>
+
+            <div class="message-content">
+                <p class="message-text fade-in-text">
+                    Christmas used to be just about lights and gifts, but ever since you came into my life, 
+                    it’s about the warmth you bring to my heart. You are my cozy winter night, 
+                    my happy place, and the only gift I will ever need.
+                </p>
+
+                <p class="message-text fade-in-text">
+                    I don't need Santa to grant me any wishes because having you by my side is already 
+                    a dream come true. Thank you for loving me, for tolerating my silliness, 
+                    and for making my world so beautiful.
+                </p>
+
+                <p class="message-signature fade-in-text">
+                    Merry Christmas, my love. You are, and always will be, my everything. ❤️
+                </p>
+            </div>
+
+            <div class="message-hearts">
+                <span class="heart-animation">🌹</span>
+                <span class="heart-animation">💏</span>
+                <span class="heart-animation">💝</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="gift-section" id="gift-surprise">
+    <div class="container">
+        <div class="gift-card" data-aos="zoom-in">
+            <h2 class="gift-title">I have one last gift for you... 🎁</h2>
+            <p class="instruction-text">Tap the box to open it</p>
+
+            <button class="gift-box-btn" onclick="openGift()">
+                <div class="gift-lid"></div>
+                <div class="gift-body"></div>
+                <div class="gift-bow"></div>
+            </button>
+        </div>
+    </div>
+</section>
+
+<div id="secret-message-overlay" class="overlay hidden">
+    <div class="overlay-content">
+        <span class="close-btn" onclick="closeGift()">&times;</span>
+        
+        <h1 class="overlay-title">My Heart is Yours ❤️</h1>
+        
+        <div class="overlay-text">
+            <p>
+                My Dearest, <br><br>
+                This digital gift box is small, but the love inside it is infinite. 
+                I wanted to take this moment to tell you that you are the most beautiful part of my day, 
+                every single day.
+            </p>
+            <p>
+                No matter how cold the winter gets, your smile is the only warmth I need. 
+                Thank you for being my partner, my best friend, and my babiee.
+            </p>
+            <p class="final-line">I Love You So Much! 💑</p>
+        </div>
+        
+        <div class="overlay-hearts">
+            <span>💖</span><span>🌹</span><span>✨</span>
+        </div>
+    </div>
+</div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Made with ❄️ for the holiday season</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
